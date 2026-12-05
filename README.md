@@ -63,3 +63,8 @@ All testing must be performed only on files for which permission has been grante
 Practical cybersecurity learning exercise.
 
 **Category:** Cybersecurity | Ethical Hacking | Kali Linux
+
+
+Author: Igboanugo Chiamaka 
+
+https://lnkd.in/p/eYzwMnHG
